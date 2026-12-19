@@ -19,30 +19,6 @@ Aplicação de linha de comando para gerenciamento de tarefas desenvolvida em C+
 - **Recursão:** empregada na listagem das tarefas (`listarTarefas`) e na desalocação da lista (`liberarLista`).
 - **Validação de entrada e tratamento de buffer:** validação de faixas válidas (ex.: prioridade de 1 a 3) e leitura segura de strings com espaços via `cin.ignore` e `cin.getline`.
 
-## Como compilar e executar
-
-Certifique-se de ter o compilador `g++` (GCC/MinGW) instalado.
-
-1. Compile o código-fonte:
-
-```bash
-g++ main.cpp -o todo
-```
-
-2. Execute o programa:
-
-- **Linux / macOS:**
-
-```bash
-./todo
-```
-
-- **Windows (Prompt de Comando / PowerShell):**
-
-```powershell
-.\todo.exe
-```
-
 > **Observação:** o código utiliza comandos de terminal do Windows (`system("cls")`, `system("pause")`) e configuração de localidade `setlocale(LC_ALL, "portuguese")`.
 
 ## Autor
