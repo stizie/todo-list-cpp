@@ -146,7 +146,7 @@ void removerTarefa(lista* L, int num) {  //remove a tarefa da lista, liberando d
 	}
 }
 
-void liberarLista(no* atual) {
+void liberarLista(no* atual) { // libera memoria de todas tarefas da lista
 	if (atual != NULL) {
 		if (atual->prox != NULL) {
 			liberarLista(atual->prox);
@@ -155,7 +155,7 @@ void liberarLista(no* atual) {
 	}
 }
 
-void filtrarListagem(lista* L, int num) {
+void filtrarListagem(lista* L, int num) { // exibe a lista de tarefas conforme a escolha do usuario
 	no* aux = L->inicio;
 	if (num == 1) { //tarefas pendentes
 		while (aux != NULL) {
@@ -174,6 +174,7 @@ void filtrarListagem(lista* L, int num) {
 		}
 	}
 	else { //prioridade
+		//devera ser substituido por logica de ordenacao por prioridade
 		while (aux != NULL) {
 			if (aux->tarefa.prioridade == 1) {
 				listarTarefas(aux, 1, 1);
@@ -198,7 +199,7 @@ void filtrarListagem(lista* L, int num) {
 
 }
 
-void editarTarefa(no* atual, int num, char nome[], int prioridade) {
+void editarTarefa(no* atual, int num, char nome[], int prioridade) { // substitui informacoes de uma tarefa ja cadastrada
 	if (atual != NULL) {
 		while (atual->prox != NULL && atual->tarefa.id != num) {
 			atual = atual->prox;
@@ -287,5 +288,5 @@ int main() {
 	iniciarLista(L);
 	menu(L);
 	liberarLista(L->inicio);
-	free(L);
+	free(L); // libera a memoria da lista
 }
