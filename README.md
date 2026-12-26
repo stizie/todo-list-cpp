@@ -23,4 +23,6 @@ Aplicação de linha de comando para gerenciamento de tarefas desenvolvida em C+
 
 ## Autor
 
-**Patrick Machado dos Santos** — estudante de Engenharia de Computação (IFSP Campus Birigui).
+**Patrick Machado dos Santos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-stizie-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/stizie)
